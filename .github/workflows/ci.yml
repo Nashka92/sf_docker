@@ -26,4 +26,3 @@ jobs:
             - name: stop and clean container
               if: always()
               run: docker compose down
-
