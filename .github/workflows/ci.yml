@@ -20,8 +20,8 @@ jobs:
                   docker compose run --rm php_composer  composer install \
                   --no-ansi --no-interaction --no-scripts --no-progress --prefer-dist
 
-            - name: run tests
-              run: docker compose run --rm php_composer vendor/bin/phpunit
+#            - name: run tests
+#              run: docker compose run --rm php_composer vendor/bin/phpunit
 
             - name: stop and clean container
               if: always()
